@@ -1,0 +1,16 @@
+.wrap {
+  border: 1px dashed #c8d8ee;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  background: #f9fcff;
+}
+
+.wrap h3 {
+  font-size: 18px;
+}
+
+.wrap p {
+  margin-top: 8px;
+  color: #516a89;
+}

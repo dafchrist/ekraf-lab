@@ -1,0 +1,70 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.authActions {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid #d7e2f0;
+  color: #3a587f;
+  background: #f8fbff;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 160ms ease;
+  text-decoration: none;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.link:hover {
+  border-color: #a9c0de;
+  background: #f1f7ff;
+  text-decoration: none;
+}
+
+.active {
+  border-color: #8caed6;
+  color: #183f70;
+  background: #eaf2ff;
+}
+
+.primaryAction {
+  border-color: #1f5d9a;
+  background: #1f5d9a;
+  color: #fff;
+}
+
+.primaryAction:hover {
+  border-color: #174975;
+  background: #174975;
+}
+
+@media (max-width: 680px) {
+  .nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .authActions {
+    margin-left: 0;
+  }
+}

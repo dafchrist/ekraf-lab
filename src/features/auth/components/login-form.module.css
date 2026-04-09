@@ -1,0 +1,62 @@
+.form {
+  display: grid;
+  gap: 10px;
+  max-width: 420px;
+}
+
+.info {
+  color: var(--brand-600);
+  font-size: 14px;
+}
+
+.error {
+  color: var(--error-700);
+  font-size: 14px;
+}
+
+.hint {
+  color: var(--text-muted, #5b708b);
+  font-size: 13px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.button {
+  padding: 10px 12px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--brand-600);
+  border-radius: 8px;
+  background: var(--brand-600);
+  color: var(--surface);
+  font-weight: 600;
+}
+
+.button:disabled {
+  opacity: 0.75;
+  cursor: not-allowed;
+}
+
+.buttonGhost {
+  padding: 10px 12px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--surface-border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--brand-600);
+  font-weight: 600;
+}
+
+.buttonGhost:disabled {
+  opacity: 0.75;
+  cursor: not-allowed;
+}

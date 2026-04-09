@@ -1,0 +1,17 @@
+.stack {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  display: grid;
+  gap: 8px;
+  max-width: min(92vw, 420px);
+}
+
+@media (max-width: 760px) {
+  .stack {
+    right: 12px;
+    left: 12px;
+    max-width: none;
+  }
+}

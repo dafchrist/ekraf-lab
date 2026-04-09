@@ -1,0 +1,22 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field span {
+  font-size: 13px;
+  color: #3f5878;
+}
+
+.field input {
+  border: 1px solid #cbdced;
+  border-radius: 10px;
+  padding: 8px 10px;
+  font: inherit;
+}
+
+.field input:focus {
+  outline: 2px solid #8cb9ff;
+  outline-offset: 1px;
+}
